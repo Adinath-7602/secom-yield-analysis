@@ -5,8 +5,7 @@ manufacturing sensor data and understand what drives yield in
 semiconductor fabrication.
 
 ## Status
-Work in progress. Currently setting up the environment and
-practising data analysis basics.
+Work in progress. Currently finished with data cleaning and test/train splitting.
 
 ## Tools
 Python, pandas, numpy, matplotlib, seaborn, scikit-learn, Jupyter
